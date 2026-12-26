@@ -34,6 +34,7 @@ Senior AI Engineer specialising in LLM-powered agentic systems and production fu
 
 - 🐛 **[Anexo - Debug Agent](https://github.com/infy-z/anexo-debug-agent)** — agentic debugging workspace for websites, web apps, and software. Local MCP/OTLP capture, log clustering, anomaly detection, root-cause analysis, BYOK any-model. **v1.0.0 released for Windows, macOS, and Linux.**
 - 🎓 **[NextStep Learning](https://github.com/infy-z/nextstep-learning)** — free CBSE Classes 6–12 learning app built for my own students: NCERT books, notes, tests, progress tracking, fee reminders. **Live:** [nextstep-learning-7xz.pages.dev](https://nextstep-learning-7xz.pages.dev)
+- 🧪 **[llm-eval-kit](https://github.com/infy-z/llm-eval-kit)** — rubric-based LLM output evaluation with deterministic hallucination flagging; Markdown/JSON reports and a CLI, no API keys required. **v0.1.0 released.**
 
 ## Selected Projects
 
@@ -46,6 +47,7 @@ Senior AI Engineer specialising in LLM-powered agentic systems and production fu
 
 ### LLM Evaluation & AI QA
 
+- 📐 **[llm-eval-kit](https://github.com/infy-z/llm-eval-kit)** — open-source Python toolkit for evaluating LLM outputs: weighted rubric scoring (accuracy, completeness, consistency, safety), unsupported-claim and PII flagging, Markdown/JSON reports, CLI, zero dependencies, CI-tested.
 - 🧪 **LLM/agent evaluation** — 300+ test cases for accuracy, consistency, and safety across client-facing chatbots and automation workflows; prompt-variation testing cut hallucination/error rate from 19% to under 3.5%.
 - 🎭 **Test automation frameworks** — Playwright/TypeScript (Page Object Model, Chromium/Firefox/WebKit, trace artifacts) and Python/Pytest with parallel execution; wired into GitHub Actions CI/CD.
 
