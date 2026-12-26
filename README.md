@@ -1,4 +1,4 @@
-# Hi, I'm Md Zahid 👋
+# Hello, People, I'm Md Zahid 👋
 
 📍 **Delhi, India** | 🤖 **AI Engineer & Agent Builder** | 💻 **Full-Stack Developer** | 🧪 **SDET / AI QA**
 
