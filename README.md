@@ -1,22 +1,20 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Md Zahid — AI Engineer & Agent Builder, Full-Stack Developer, SDET / AI QA" width="100%"/>
-</p>
-
-<p align="center">
-  <a href="https://github.com/infy-z"><img src="https://img.shields.io/badge/GitHub-infy--z-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://www.linkedin.com/in/infy-z"><img src="https://img.shields.io/badge/LinkedIn-infy--z-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.instagram.com/infy_z/"><img src="https://img.shields.io/badge/Instagram-@infy__z-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <img src="https://img.shields.io/badge/Delhi-India-FF9933?style=flat-square&logo=googlemaps&logoColor=white" alt="Delhi, India"/>
-  <img src="https://img.shields.io/badge/Open_to-AI_Engineering_%2F_SDET_roles-2ea44f?style=flat-square" alt="Open to AI Engineering / SDET roles"/>
-</p>
-
 # Hi, I'm Md Zahid 👋
 
 📍 **Delhi, India** | 🤖 **AI Engineer & Agent Builder** | 💻 **Full-Stack Developer** | 🧪 **SDET / AI QA**
 
-Three pillars, one builder: I design **LLM-powered agents** (RAG pipelines, multi-agent LangGraph/CrewAI workflows, tool-calling agents), I ship the **full-stack products** they run in (Python/Django/FastAPI, React/TypeScript, production web, e-commerce, and Android platforms), and I **test AI systems like an SDET** (LLM evaluation, Playwright/API frameworks in CI/CD). Currently building **[Anexo - Debug Agent](https://github.com/infy-z/anexo-debug-agent)**, where agents debug software with proof, not guesses.
+I build LLM-powered agents and the full-stack products they run in — and I test AI systems like an SDET. Currently building **[Anexo - Debug Agent](https://github.com/infy-z/anexo-debug-agent)**, where agents debug software with proof, not guesses.
 
-6+ years of full-stack development, 7+ AI and test-automation projects shipped, 20+ production websites built, client work across 14+ engagements. BCA + B.Com. Hindi (native) · English (professional) · Urdu (conversational).
+6+ years of full-stack development, 7+ AI and test-automation projects shipped, 20+ production websites built, client work across 14+ engagements.
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Playwright](https://img.shields.io/badge/-Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Tauri](https://img.shields.io/badge/-Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
+![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/-CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 ## Proof, not adjectives
 
@@ -64,25 +62,25 @@ Three pillars, one builder: I design **LLM-powered agents** (RAG pipelines, mult
 
 ## Skills
 
-**🤖 AI / Agentic Systems**
+**AI / Agentic Systems**
 
 ![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![CrewAI](https://img.shields.io/badge/-CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=white) ![RAG](https://img.shields.io/badge/-RAG-412991?style=flat-square&logo=openai&logoColor=white) ![MCP](https://img.shields.io/badge/-MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![OpenAI API](https://img.shields.io/badge/-OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white) ![Claude API](https://img.shields.io/badge/-Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Gemini API](https://img.shields.io/badge/-Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white) ![LangSmith](https://img.shields.io/badge/-LangSmith-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Pinecone](https://img.shields.io/badge/-Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white) ![Chroma](https://img.shields.io/badge/-Chroma-FF6B35?style=flat-square) ![Weaviate](https://img.shields.io/badge/-Weaviate-01CC74?style=flat-square) ![pgvector](https://img.shields.io/badge/-pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![n8n](https://img.shields.io/badge/-n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Make](https://img.shields.io/badge/-Make-6D00CC?style=flat-square&logo=make&logoColor=white)
 
 RAG architecture · multi-agent orchestration · tool calling & system-prompt design · memory architecture · evals & observability · cost/token optimization · AI-assisted testing (self-healing locators, AI test generation)
 
-**💻 Full-Stack Development**
+**Full-Stack Development**
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white) ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/-Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black) ![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Tauri](https://img.shields.io/badge/-Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white) ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
 
 REST APIs · payment-gateway integrations · database schema design & query optimisation · asyncio/aiohttp
 
-**🧪 Test Automation & AI QA**
+**Test Automation & AI QA**
 
 ![Playwright](https://img.shields.io/badge/-Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Selenium](https://img.shields.io/badge/-Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white) ![Appium](https://img.shields.io/badge/-Appium-662D91?style=flat-square&logo=appium&logoColor=white) ![Pytest](https://img.shields.io/badge/-Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Cucumber / BDD](https://img.shields.io/badge/-Cucumber_%2F_BDD-23D96C?style=flat-square&logo=cucumber&logoColor=black) ![API Testing](https://img.shields.io/badge/-API_Testing-FF6C37?style=flat-square) ![LLM Evaluation](https://img.shields.io/badge/-LLM_Evaluation-412991?style=flat-square&logo=openai&logoColor=white)
 
 Page Object Model · cross-browser & regression testing · RestAssured · trace artifacts & HTML reporting
 
-**☁️ Cloud, DevOps, Mobile & Automation**
+**Cloud, DevOps, Mobile & Automation**
 
 ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Google Cloud](https://img.shields.io/badge/-Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Android](https://img.shields.io/badge/-Android-3DDC84?style=flat-square&logo=android&logoColor=black) ![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![React Native](https://img.shields.io/badge/-React_Native-61DAFB?style=flat-square&logo=react&logoColor=black) ![Shopify](https://img.shields.io/badge/-Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white) ![WordPress](https://img.shields.io/badge/-WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white) ![SEO](https://img.shields.io/badge/-SEO-4285F4?style=flat-square&logo=googleanalytics&logoColor=white)
 
@@ -92,9 +90,7 @@ AWS EC2/S3/Lambda/RDS/CloudFront · CI/CD pipelines · Play Store deployment & A
 
 ![GitHub Contribution Graph](https://gitlyy.vercel.app/api/contribution?username=infy-z&hide_border=true)
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=infy-z&theme=tokyonight&hide_border=true)](https://github.com/infy-z)
 
-🏆 **Achievements earned:** YOLO · Pull Shark — more unlocking through real shipping: merged PRs, answered discussions, and tools people star.
 
 ## What I'm Doing
 
