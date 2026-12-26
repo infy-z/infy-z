@@ -1,8 +1,8 @@
 # Hello, People, I'm Md Zahid 👋
 
-📍 **Delhi, India** | 🤖 **AI Engineer & Agent Builder** | 💻 **Full-Stack Developer** | 🧪 **SDET / AI QA**
+📍 **Delhi, India** | 🤖 **Senior AI Engineer — Generative & Agentic AI** | 💻 **Full-Stack Developer** | 🧪 **SDET / AI QA**
 
-I build LLM-powered agents and the full-stack products they run in — and I test AI systems like an SDET. Currently building **[Anexo - Debug Agent](https://github.com/infy-z/anexo-debug-agent)**, where agents debug software with proof, not guesses.
+Senior AI Engineer specialising in LLM-powered agentic systems and production full-stack products, with a strong focus on evaluation, reliability, and test automation. Currently building **[Anexo - Debug Agent](https://github.com/infy-z/anexo-debug-agent)**, an agentic debugging workspace focused on evidence-based root-cause analysis.
 
 6+ years of full-stack development, 7+ AI and test-automation projects shipped, 20+ production websites built, client work across 14+ engagements.
 
@@ -16,7 +16,7 @@ I build LLM-powered agents and the full-stack products they run in — and I tes
 ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/-CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-## Proof, not adjectives
+## Selected Professional Results
 
 | Result | How |
 |---|---|
@@ -35,7 +35,7 @@ I build LLM-powered agents and the full-stack products they run in — and I tes
 - 🐛 **[Anexo - Debug Agent](https://github.com/infy-z/anexo-debug-agent)** — agentic debugging workspace for websites, web apps, and software. Local MCP/OTLP capture, log clustering, anomaly detection, root-cause analysis, BYOK any-model. **v1.0.0 released for Windows, macOS, and Linux.**
 - 🎓 **[NextStep Learning](https://github.com/infy-z/nextstep-learning)** — free CBSE Classes 6–12 learning app built for my own students: NCERT books, notes, tests, progress tracking, fee reminders. **Live:** [nextstep-learning-7xz.pages.dev](https://nextstep-learning-7xz.pages.dev)
 
-## Current Projects
+## Selected Projects
 
 ### AI Agents & LLM Systems
 
@@ -92,12 +92,12 @@ AWS EC2/S3/Lambda/RDS/CloudFront · CI/CD pipelines · Play Store deployment & A
 
 
 
-## What I'm Doing
+## Current Focus
 
 - **Building in public** — every improvement ships as a versioned release; old releases stay downloadable
-- **Loop engineering** — goal, maker, checker, repeat until verified; no "done" without proof
+- **Agentic engineering workflows** — goal-driven development with maker/checker review and verification gates
 - **Teaching** — running NextStep Learning for my institute students, Classes 6–12
-- **Learning deeply** — neural networks from first principles, philosophy across traditions, AI agents
+- **Professional development** — neural networks from first principles, AI agents, and philosophy across traditions
 
 ## Connect
 
@@ -105,10 +105,10 @@ AWS EC2/S3/Lambda/RDS/CloudFront · CI/CD pipelines · Play Store deployment & A
 [![LinkedIn](https://img.shields.io/badge/-infy--z-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/infy-z)
 [![Instagram](https://img.shields.io/badge/-@infy__z-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/infy_z/)
 
-Open to **AI engineering, agentic AI, and SDET roles** — remote or Delhi NCR.
+Open to **Senior AI Engineer, Generative/Agentic AI, Full-Stack Developer, and SDET opportunities** — remote or Delhi NCR.
 
 ---
 
 ### Philosophy
 
-> Humans do not invent from nothing. We take our predecessors' ideas, correct their errors, organise them, and express the hidden truth. Ship beats perfect — but verified beats shipped.
+> Humans do not invent from nothing. We take our predecessors' ideas, correct their errors, organise them, and express the hidden truth. I value iterative delivery, verified quality, and evidence-based engineering.
