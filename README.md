@@ -56,6 +56,10 @@ Senior AI Engineer specialising in LLM-powered agentic systems and production fu
 
 - 🛡️ **[honeytoken-scan](https://github.com/infy-z/honeytoken-scan)** — open-source Python toolkit porting Anthropic's honeytokens pattern locally: generate and register fake canaries, screen agent inputs and tool outputs before inference, fail-closed deny with reference-ID alerts (the canary value is never exposed), exact/base64/hex/reversed evasion checks, CLI, zero dependencies, CI-tested on Python 3.10–3.12 (17 tests).
 
+### Debugging & Observability
+
+- 🪵 **[log-cluster](https://github.com/infy-z/log-cluster)** — open-source Python toolkit from the Anexo ecosystem that clusters log and error lines by failure signature: masks variable parts (timestamps, UUIDs, paths, numbers), fingerprints each signature, and groups repeats with counts, first/last seen, and representative samples; Markdown/JSON reports, CLI, zero dependencies, CI-tested on Python 3.10–3.12 (17 tests).
+
 ### Full-Stack Products
 
 - 🛒 **E-commerce platform** — end-to-end store ownership: theme, catalog, analytics, SEO, AI chatbot in the CRM workflow; conversion +24%, review submissions +35%.
