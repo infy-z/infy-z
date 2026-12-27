@@ -35,6 +35,7 @@ Senior AI Engineer specialising in LLM-powered agentic systems and production fu
 - 🐛 **[Anexo - Debug Agent](https://github.com/infy-z/anexo-debug-agent)** — agentic debugging workspace for websites, web apps, and software. Local MCP/OTLP capture, log clustering, anomaly detection, root-cause analysis, BYOK any-model. **v1.0.0 released for Windows, macOS, and Linux.**
 - 🎓 **[NextStep Learning](https://github.com/infy-z/nextstep-learning)** — free CBSE Classes 6–12 learning app built for my own students: NCERT books, notes, tests, progress tracking, fee reminders. **Live:** [nextstep-learning-7xz.pages.dev](https://nextstep-learning-7xz.pages.dev)
 - 🧪 **[llm-eval-kit](https://github.com/infy-z/llm-eval-kit)** — rubric-based LLM output evaluation with deterministic hallucination flagging; Markdown/JSON reports and a CLI, no API keys required. **v0.1.0 released.**
+- 🛡️ **[honeytoken-scan](https://github.com/infy-z/honeytoken-scan)** — fake-canary tripwires for AI agents: screen text and files before inference, deny and alert on any hit, zero dependencies. **v0.1.0 released, 17 tests.**
 
 ## Selected Projects
 
@@ -50,6 +51,10 @@ Senior AI Engineer specialising in LLM-powered agentic systems and production fu
 - 📐 **[llm-eval-kit](https://github.com/infy-z/llm-eval-kit)** — open-source Python toolkit for evaluating LLM outputs: weighted rubric scoring (accuracy, completeness, consistency, safety), unsupported-claim and PII flagging, Markdown/JSON reports, CLI, zero dependencies, CI-tested.
 - 🧪 **LLM/agent evaluation** — 300+ test cases for accuracy, consistency, and safety across client-facing chatbots and automation workflows; prompt-variation testing cut hallucination/error rate from 19% to under 3.5%.
 - 🎭 **Test automation frameworks** — Playwright/TypeScript (Page Object Model, Chromium/Firefox/WebKit, trace artifacts) and Python/Pytest with parallel execution; wired into GitHub Actions CI/CD.
+
+### AI Agent Security
+
+- 🛡️ **[honeytoken-scan](https://github.com/infy-z/honeytoken-scan)** — open-source Python toolkit porting Anthropic's honeytokens pattern locally: generate and register fake canaries, screen agent inputs and tool outputs before inference, fail-closed deny with reference-ID alerts (the canary value is never exposed), exact/base64/hex/reversed evasion checks, CLI, zero dependencies, CI-tested on Python 3.10–3.12 (17 tests).
 
 ### Full-Stack Products
 
