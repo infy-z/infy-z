@@ -32,10 +32,10 @@ Senior AI Engineer specialising in LLM-powered agentic systems and production fu
 
 ## Start Here
 
-- 🐛 **[Anexo - Debug Agent](https://github.com/infy-z/anexo-debug-agent)** — agentic debugging workspace for websites, web apps, and software. Local MCP/OTLP capture, log clustering, anomaly detection, root-cause analysis, BYOK any-model. **v1.0.0 released for Windows, macOS, and Linux.**
+- 🐛 **[Anexo - Debug Agent](https://github.com/infy-z/anexo-debug-agent)** — agentic debugging workspace for websites, web apps, and software. Local MCP/OTLP capture, log clustering, anomaly detection, root-cause analysis, BYOK any-model. **v1.1.1 released for Windows, macOS, and Linux.**
 - 🎓 **[NextStep Learning](https://github.com/infy-z/nextstep-learning)** — free CBSE Classes 6–12 learning app built for my own students: NCERT books, notes, tests, progress tracking, fee reminders. **Live:** [nextstep-learning-7xz.pages.dev](https://nextstep-learning-7xz.pages.dev)
 - 🧪 **[llm-eval-kit](https://github.com/infy-z/llm-eval-kit)** — rubric-based LLM output evaluation with deterministic hallucination flagging; Markdown/JSON reports and a CLI, no API keys required. **v0.1.0 released.**
-- 🛡️ **[honeytoken-scan](https://github.com/infy-z/honeytoken-scan)** — fake-canary tripwires for AI agents: screen text and files before inference, deny and alert on any hit, zero dependencies. **v0.1.0 released, 17 tests.**
+- 🛡️ **[Spider Sense](https://github.com/infy-z/spider-sense)** — fake-canary tripwires for AI agents: screen text and files before inference, deny and alert on any hit, zero dependencies. **v0.1.0 released, 17 tests.**
 
 ## Selected Projects
 
@@ -54,7 +54,7 @@ Senior AI Engineer specialising in LLM-powered agentic systems and production fu
 
 ### AI Agent Security
 
-- 🛡️ **[honeytoken-scan](https://github.com/infy-z/honeytoken-scan)** — open-source Python toolkit porting Anthropic's honeytokens pattern locally: generate and register fake canaries, screen agent inputs and tool outputs before inference, fail-closed deny with reference-ID alerts (the canary value is never exposed), exact/base64/hex/reversed evasion checks, CLI, zero dependencies, CI-tested on Python 3.10–3.12 (17 tests).
+- 🛡️ **[Spider Sense](https://github.com/infy-z/spider-sense)** — open-source Python toolkit porting Anthropic's honeytokens pattern locally: generate and register fake canaries, screen agent inputs and tool outputs before inference, fail-closed deny with reference-ID alerts (the canary value is never exposed), exact/base64/hex/reversed evasion checks, CLI, zero dependencies, CI-tested on Python 3.10–3.12 (17 tests).
 
 ### Debugging & Observability
 
@@ -108,7 +108,7 @@ AWS EC2/S3/Lambda/RDS/CloudFront · CI/CD pipelines · Play Store deployment & A
 - **Building in public** — every improvement ships as a versioned release; old releases stay downloadable
 - **Agentic engineering workflows** — goal-driven development with maker/checker review and verification gates
 - **Teaching** — running NextStep Learning for my institute students, Classes 6–12
-- **Professional development** — neural networks from first principles, AI agents, and philosophy across traditions
+- **Professional development** — neural networks from first principles, AI agents, and clear thinking across traditions
 
 ## Connect
 
@@ -120,6 +120,4 @@ Open to **Senior AI Engineer, Generative/Agentic AI, Full-Stack Developer, and S
 
 ---
 
-### Philosophy
-
-> Humans do not invent from nothing. We take our predecessors' ideas, correct their errors, organise them, and express the hidden truth. I value iterative delivery, verified quality, and evidence-based engineering.
+*I build by recalling what came before, organising it, correcting its errors, and improving it — then verifying the result.*
