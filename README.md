@@ -34,7 +34,7 @@ Senior AI Engineer specialising in LLM-powered agentic systems and production fu
 
 - 🐛 **[Anexo - Debug Agent](https://github.com/infy-z/anexo-debug-agent)** — agentic debugging workspace for websites, web apps, and software. Local MCP/OTLP capture, log clustering, anomaly detection, root-cause analysis, BYOK any-model. **v1.1.1 released for Windows, macOS, and Linux.**
 - 🎓 **[NextStep Learning](https://github.com/infy-z/nextstep-learning)** — free CBSE Classes 6–12 learning app built for my own students: NCERT books, notes, tests, progress tracking, fee reminders. **Live:** [nextstep-learning-7xz.pages.dev](https://nextstep-learning-7xz.pages.dev)
-- 🧪 **[llm-eval-kit](https://github.com/infy-z/llm-eval-kit)** — rubric-based LLM output evaluation with deterministic hallucination flagging; Markdown/JSON reports and a CLI, no API keys required. **v0.1.0 released.**
+- 🧪 **[llm-eval-kit](https://github.com/infy-z/llm-eval-kit)** — rubric-based LLM output evaluation with deterministic hallucination flagging; Markdown/JSON reports and a CLI, no API keys required. **v0.1.2 released.**
 - 🛡️ **[Spider Sense](https://github.com/infy-z/spider-sense)** — fake-canary tripwires for AI agents: screen text and files before inference, deny and alert on any hit, zero dependencies. **v0.1.0 released, 17 tests.**
 
 ## Selected Projects
