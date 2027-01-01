@@ -16,6 +16,18 @@ Senior AI Engineer specialising in LLM-powered agentic systems and production fu
 ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/-CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
+## My GitHub Story
+
+| Card | Story |
+|---|---|
+| **The beginning** | Joined GitHub in February 2026; 316 days in when this story was unwrapped |
+| **The output** | 9 public repositories, 169 contributions, 15 active days, 7-day best streak |
+| **Home language** | Python — with Rust and TypeScript in production tools |
+| **Crown jewel** | [Anexo - Debug Agent](https://github.com/infy-z/anexo-debug-agent), an agentic debugging workspace |
+| **Coder name** | *The Fresh Python Weekend Warrior* — the real work starts when the work week ends |
+
+[Open my animated GitHub story](https://gh-unwrapped.com/u/infy-z)
+
 ## Selected Professional Results
 
 | Result | How |
@@ -34,7 +46,7 @@ Senior AI Engineer specialising in LLM-powered agentic systems and production fu
 
 - 🐛 **[Anexo - Debug Agent](https://github.com/infy-z/anexo-debug-agent)** — agentic debugging workspace for websites, web apps, and software. Local MCP/OTLP capture, log clustering, anomaly detection, root-cause analysis, BYOK any-model. **v1.1.1 released for Windows, macOS, and Linux.**
 - 🎓 **[NextStep Learning](https://github.com/infy-z/nextstep-learning)** — free CBSE Classes 6–12 learning app built for my own students: NCERT books, notes, tests, progress tracking, fee reminders. **Live:** [nextstep-learning-7xz.pages.dev](https://nextstep-learning-7xz.pages.dev)
-- 🧪 **[llm-eval-kit](https://github.com/infy-z/llm-eval-kit)** — rubric-based LLM output evaluation with deterministic hallucination flagging; Markdown/JSON reports and a CLI, no API keys required. **v0.1.2 released.**
+- 🧪 **[llm-eval-kit](https://github.com/infy-z/llm-eval-kit)** — rubric-based LLM output evaluation with deterministic hallucination flagging; Markdown/JSON reports and a CLI, no API keys required. **v0.2.0 — judge bias audit, 32 tests.**
 - 🛡️ **[Spider Sense](https://github.com/infy-z/spider-sense)** — fake-canary tripwires for AI agents: screen text and files before inference, deny and alert on any hit, zero dependencies. **v0.1.0 released, 17 tests.**
 
 ## Selected Projects
@@ -113,7 +125,7 @@ AWS EC2/S3/Lambda/RDS/CloudFront · CI/CD pipelines · Play Store deployment & A
 ## Connect
 
 [![GitHub](https://img.shields.io/badge/-infy--z-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/infy-z)
-[![LinkedIn](https://img.shields.io/badge/-infy--z-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/infy-z)
+[![LinkedIn](https://img.shields.io/badge/-infy--z-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-zahid-ai)
 [![Instagram](https://img.shields.io/badge/-@infy__z-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/infy_z/)
 
 Open to **Senior AI Engineer, Generative/Agentic AI, Full-Stack Developer, and SDET opportunities** — remote or Delhi NCR.
